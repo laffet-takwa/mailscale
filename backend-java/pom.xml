@@ -25,7 +25,7 @@
         <commons-csv.version>1.14.1</commons-csv.version>
         <html-sanitizer.version>20261011.1</html-sanitizer.version>
         <testcontainers.version>2.0.5</testcontainers.version>
-        <awaitility.version>4.3.0</awaitility.version>
+        <awaitility.version>4.4.0</awaitility.version>
         <checkstyle.version>10.26.1</checkstyle.version>
         <maven-checkstyle-plugin.version>3.6.0</maven-checkstyle-plugin.version>
         <spotbugs.version>4.9.3.0</spotbugs.version>
